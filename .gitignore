@@ -2,3 +2,23 @@ build*/
 *~
 *.pyc
 *.pyo
+
+# Nix/direnv files
+.direnv/
+.devenv/
+result
+result-*
+
+# Yocto cache directories (if stored locally)
+downloads/
+sstate-cache/
+
+# NVIDIA SDK Manager downloads (if stored in repo)
+sdkm_downloads/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
